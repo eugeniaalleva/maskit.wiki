@@ -1,3 +1,3 @@
 Welcome to the maskit wiki!
-Link to the [subpage](/subpage)
+Link to the [subpage](/Subpage)
 
